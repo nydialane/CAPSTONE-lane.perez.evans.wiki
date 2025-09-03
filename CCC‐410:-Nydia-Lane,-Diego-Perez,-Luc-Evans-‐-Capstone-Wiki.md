@@ -4,7 +4,7 @@ Welcome to the CAPSTONE-lane.perez.evans wiki!
 
 ### Capstone Topic Ideas
 
-Topic 1
+[text]()
 
 Topic 2
 
