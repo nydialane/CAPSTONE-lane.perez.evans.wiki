@@ -4,9 +4,9 @@ Welcome to the CAPSTONE-lane.perez.evans wiki!
 
 ### Capstone Topic Ideas
 
-[text]()
+[Topic 1](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Topic-Selection#topic-1)
 
-Topic 2
+[Topic 2](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Topic-Selection#topic-2)
 
 ***
 
