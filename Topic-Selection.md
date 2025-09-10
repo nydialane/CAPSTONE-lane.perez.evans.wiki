@@ -16,9 +16,9 @@ Looking through the various bluetooth attack methods, we will extract different 
 
 - For the attack…
 
-         - Execute the Bluetooth attack
+        - Execute the Bluetooth attack
 
-         - Test how much information we can gather from our target devices 
+        - Test how much information we can gather from our target devices 
 
      - For successful attacks…
 
