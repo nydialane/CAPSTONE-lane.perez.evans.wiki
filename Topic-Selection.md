@@ -16,25 +16,25 @@ Looking through the various bluetooth attack methods, we will extract different 
 
 - For the attack…
 
-- Execute the Bluetooth attack
+         - Execute the Bluetooth attack
 
-- Test how much information we can gather from our target devices 
+         - Test how much information we can gather from our target devices 
 
-- For successful attacks…
+     - For successful attacks…
 
-- Document how attacks occurred and what the outcomes were
+         - Document how attacks occurred and what the outcomes were
 
-- Propose potential solutions to successful attacks
+         - Propose potential solutions to successful attacks
 
-- Prepare a vulnerability report on the device 
+         - Prepare a vulnerability report on the device 
 
-- For unsuccessful attacks…
+     - For unsuccessful attacks…
 
-- Document how attacks failed and what outcomes were
+         - Document how attacks failed and what outcomes were
 
-- Prepare a vulnerability report on the device 
+         - Prepare a vulnerability report on the device 
 
-- After an attack…
+     - After an attack…
 
 - Report findings in a formal presentation and/or written report
 
