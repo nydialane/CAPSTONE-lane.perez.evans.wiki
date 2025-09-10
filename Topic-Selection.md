@@ -41,6 +41,7 @@ Looking through the various bluetooth attack methods, we will extract different 
 - Look into what's left on the device after a Bluetooth attack attempt
 
 References:
+
 [1] Howarth, J. (2025, June 18). How Many People Own Smartphones? (2025-2029). Exploding Topics. Retrieved September 3, 2025, from https://explodingtopics.com/blog/smartphone-stats
 
 [2] Vakulov, A. (n.d.). Forbes. https://www.forbes.com/sites/alexvakulov/2025/02/20/11-types-of-bluetooth-attacks-and-how-to-protect-your-devices/
