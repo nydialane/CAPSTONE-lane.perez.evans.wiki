@@ -1,6 +1,49 @@
 # Topic 1:
 
+## Bluetooth Attack
 
+### Problem Statement:
+
+With over 7 billion mobile devices being used in 2025 [[1](https://explodingtopics.com/blog/smartphone-stats)], we want to know what vulnerabilities may exist in people’s everyday lives. If 90% of the world’s population owns a smartphone, what issues may arise? We intend to explore the gaps in security of everyday mobile device use. Our main area of focus will be bluetooth attacks, which take advantage of devices that have bluetooth enabled but unused [[2](https://www.forbes.com/sites/alexvakulov/2025/02/20/11-types-of-bluetooth-attacks-and-how-to-protect-your-devices/)]. We intend to gain a deeper understanding of bluetooth device attacks and exploitations in an effort to come up with solutions to these issues. 
+
+### Proposed Solutions:
+
+Looking through the various bluetooth attack methods, we will extract different perspectives and strategies to build our own comprehensive bluetooth attack. After a successful attack, we will draft known solutions to our problems in a formal presentation and/or report. Along with this, we will research and dissect the repercussions of both a successful and unsuccessful attack from the perspective of the victim. This report will inform end-users on what they can do in order to prevent further attacks from being successful. Our solutions will be aligned with other outlets of cybersecurity information, such as NIST’s Guide to Bluetooth Security [[3](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-121r2-upd1.pdf)].
+
+### Scope:
+
+- Find a combination of Bluetooth attacks to deploy on a device
+
+- For the attack…
+
+- Execute the Bluetooth attack
+
+- Test how much information we can gather from our target devices 
+
+- For successful attacks…
+
+- Document how attacks occurred and what the outcomes were
+
+- Propose potential solutions to successful attacks
+
+- Prepare a vulnerability report on the device 
+
+- For unsuccessful attacks…
+
+- Document how attacks failed and what outcomes were
+
+- Prepare a vulnerability report on the device 
+
+- After an attack…
+
+- Report findings in a formal presentation and/or written report
+
+- Look into what's left on the device after a Bluetooth attack attempt
+
+References:
+[1] Howarth, J. (2025, June 18). How Many People Own Smartphones? (2025-2029). Exploding Topics. Retrieved September 3, 2025, from https://explodingtopics.com/blog/smartphone-stats
+[2] Vakulov, A. (n.d.). Forbes. https://www.forbes.com/sites/alexvakulov/2025/02/20/11-types-of-bluetooth-attacks-and-how-to-protect-your-devices/
+[3] Padgette, J., Bahr, J., Batra, M., Holtmann, M., Smithbey, R., Chen, L., & Scarfone, K. (2022, January 19). Guide to Bluetooth Security. NIST Technical Series Publications. Retrieved September 3, 2025, from https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-121r2-upd1.pdf
 
 
 
@@ -21,15 +64,15 @@ Implementing a fully hardened network and demonstrating its advantages and disad
 
 - Build a network of 3 boxes
 
-> 2 PCs
+* 2 PCs
 
-> AD
+* AD
 
-> FW
+* FW
 
-> FW
+* FW
 
-> External Network PC
+* External Network PC
 
 - Implement security solutions such as firewalls, MFA, domains, and other security rules
 
