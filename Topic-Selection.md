@@ -14,7 +14,7 @@ Looking through the various bluetooth attack methods, we will extract different 
 
 - Find a combination of Bluetooth attacks to deploy on a device
 
-- For the attack…
+     - For the attack…
 
         - Execute the Bluetooth attack
 
