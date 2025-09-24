@@ -17,5 +17,5 @@ Welcome to the CAPSTONE wiki for Nydia Lane, Diego Perez, and Luc Evans!
 
 ### Literature Review
 
-Into the depths of bluetooth attacks.
+[Topic 1 - Literature Review](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Literature-Review)
 
