@@ -1,6 +1,6 @@
 # CCC‐410: Nydia Lane, Diego Perez, Luc Evans ‐ Capstone Wiki
 
-Welcome to the CAPSTONE-lane.perez.evans wiki!
+Welcome to the CAPSTONE wiki for Nydia Lane, Diego Perez, and Luc Evans!
 
 <img width="220" height="170" alt="image" src="https://github.com/user-attachments/assets/e0e00873-a1df-4a68-b3d3-99311e0c8c7d" />
 
