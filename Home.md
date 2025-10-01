@@ -19,3 +19,7 @@ Welcome to the CAPSTONE wiki for Nydia Lane, Diego Perez, and Luc Evans!
 
 [Topic 1 - Literature Review](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Literature-Review)
 
+### Methodology Draft
+
+[10/1/25 - Methodology Draft](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Methodology-Draft)
+
