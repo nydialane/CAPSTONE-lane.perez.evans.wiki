@@ -13,8 +13,8 @@ We will attempt each of the three following attacks, as outlined by our literatu
 * Bluesmacking  
 * Bluejacking
 
-## Before Attacking
-Prior to demonstrating each of our attacks, we will document the environment and devices that exist in our scenarios.
+## Before Treatment
+Prior to treatment, we will document the environment and devices that exist in our scenarios.
 
-## After Attacking
-We are unsure about what attacks will succeed and what will fail; regardless, we will document all findings from our environment. This will include devices used, attack success or failure, and recommendations for mitigating future attacks. 
+## After Treatment
+We are unsure about what treatment will succeed and what will fail; regardless, we will document all findings from our environment. This will include devices used, attack success or failure, and recommendations for mitigating future attacks. 
