@@ -13,7 +13,7 @@ Bluesmacking is one of many various bluetooth attacks. It involves taking advant
 Bluejacking is another attack that exploits bluetooth technology. This involves unsolicited messages being sent from an attacker to a target via bluetooth. These messages are often malicious, potentially exposing a target to phishing attacks or malware. The physical distance between an attacker and a target can be as little as 10 meters or as great as 100 meters. Launching this attack often starts with an adversary running a scanner that can detect exposed devices. They then establish connections using malicious software, followed by carrying out the bluejacking portion of the attack. This attack does not inherently steal data or corrupt devices, but malware may be deployed as a result of this attack [3]. This information serves our project well because it gives us a baseline to start from with this attack. However, like the previous example, detailed descriptions of the attack process are lacking. We intend to document the process of the attack from beginning to end. 
 
 ## References
-[1] Bluesnarfing Attack in Wireless Networks. (2025, July 23). GeeksforGeeks. Retrieved September 28, 2025, from https://www.geeksforgeeks.org/ethical-hacking/bluesnarfing-attack-in-wireless-networks/\
+[1] Bluesnarfing Attack in Wireless Networks. (2025, July 23). GeeksforGeeks. Retrieved September 28, 2025, from https://www.geeksforgeeks.org/ethical-hacking/bluesnarfing-attack-in-wireless-networks/
 
 [2] N. Patel, H. Wimmer and C. M. Rebman, "Investigating Bluetooth Vulnerabilities to Defend from Attacks," 2021 5th International Symposium on Multidisciplinary Studies and Innovative Technologies (ISMSIT), Ankara, Turkey, 2021, pp. 549-554, doi: 10.1109/ISMSIT52890.2021.9604655.
 
