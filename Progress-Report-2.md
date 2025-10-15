@@ -1,3 +1,5 @@
+# Progress Report 1
+
 This week, we emailed Furkan formally requesting our devices from last week’s report. Additionally, we have drafted our steps for the other two bluetooth attacks we intend on carrying out. The steps for Bluejacking and Bluesmacking are outlined below:
 
 Bluesmacking:
