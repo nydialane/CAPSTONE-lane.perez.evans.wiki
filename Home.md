@@ -22,10 +22,13 @@ Welcome to the CAPSTONE wiki for Nydia Lane, Diego Perez, and Luc Evans!
 ### Methodology Draft
 
 [10/1/25 - Methodology Draft](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Methodology-Draft)
+[10/22/25 - Methodology]()
 
 ### Preliminary Work 
 
 [Progress Report 1](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Progress-Report-1)
 
 [Progress Report 2](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Progress-Report-2)
+
+[Progress Report 3]()
 
