@@ -21,13 +21,12 @@ We will attempt each of the three following treatments, as outlined by our liter
 4. View exfiltrated data from the attacker device.
 
 
-### Bluesmacking: https://www.geeksforgeeks.org/ethical-hacking/bluesmack-attack-in-wireless-networks/
+### Bluesmacking
 1. Hackers first use standard tools such as l2ping that come with the Linux Bluexutils package. 
 2. The I2ping tool allows hackers to specify the packet length using several commands. As a result, Bluetooth-enabled devices are overwhelmed by the malicious demands of hackers, and victims are unable to operate the device. 
 3. Attack atlas can interfere with the normal operation of the victim's device and even affect the performance of the device.
 
-### Bluejacking: https://ntlap.hashnode.dev/bluetooth-hacking-exposed-uncovering-security-threats#bluetooth-basics
-https://www.geeksforgeeks.org/techtips/what-is-bluejacking/
+### Bluejacking
 1. Attacker opens their contacts and creates a new contact.
 2. The attacker does not save a name and number; rather they save the message in place of the contact and does not need to save a number (It is optional if they want to send a business card, they can save the number).
 3. The attacker would scan for nearby Bluetooth devices.
@@ -40,3 +39,8 @@ Prior to treatment, we will document the environment and devices that exist in o
 
 ## After Treatment
 We are unsure about what treatment will succeed and what will fail; regardless, we will document all findings from our environment. This will include devices used, attack success or failure, and recommendations for mitigating future attacks. 
+
+## Useful Links
+* https://www.geeksforgeeks.org/ethical-hacking/bluesmack-attack-in-wireless-networks/
+* https://ntlap.hashnode.dev/bluetooth-hacking-exposed-uncovering-security-threats#bluetooth-basics
+* https://www.geeksforgeeks.org/techtips/what-is-bluejacking/
