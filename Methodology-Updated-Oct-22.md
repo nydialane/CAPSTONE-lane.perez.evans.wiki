@@ -22,8 +22,4 @@ https://www.geeksforgeeks.org/techtips/what-is-bluejacking/
 Attacker opens their contacts and creates a new contact. The attacker does not save a name and number; rather they save the message in place of the contact and does not need to save a number (It is optional if they want to send a business card, they can save the number). The attacker would scan for nearby Bluetooth devices. The attacker would then share the contact with the Bluetooth device connected. The message will reach the recipient and they will have no clue as to who had sent the message.
 
 
-## Before Treatment
-Prior to treatment, we will document the environment and devices that exist in our scenarios.
-
-## After Treatment
-We are unsure about what treatment will succeed and what will fail; regardless, we will document all findings from our environment. This will include devices used, attack success or failure, and recommendations for mitigating future attacks. 
+## Attack Prevention
