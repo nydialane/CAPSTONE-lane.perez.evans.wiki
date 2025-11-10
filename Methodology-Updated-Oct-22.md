@@ -9,7 +9,7 @@ We will use at least one attacker device and one victim device for each test. Ou
 ## Attacks
 We will attempt each of the three following attacks, as outlined by our literature review:
 
-* Bluesnarfin
+* Bluesnarfing
 
 * Bluesmacking: https://www.geeksforgeeks.org/ethical-hacking/bluesmack-attack-in-wireless-networks/
 
