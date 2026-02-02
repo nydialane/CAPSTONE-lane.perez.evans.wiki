@@ -4,7 +4,7 @@
 
 ### ✨ [Literature Review](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Literature-Review)
 
-### ✨ [Methodology]()
+### ✨ [Methodology](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM1-%E2%80%90-Methodology)
 
 ### ✨ [Preliminary Report]()
 
