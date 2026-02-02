@@ -9,11 +9,11 @@ We first grabbed the proper Kali image that's compatible with our Raspberry Pi. 
 
 <img width="621" height="510" alt="Screenshot 2026-02-01 at 8 40 17 PM" src="https://github.com/user-attachments/assets/01251b13-4aef-4466-8786-8142951f0687" />
 
-Next we had to then flash this ISO onto our Raspberry Pi, we used balenaEtcher to achieve this. balenaEctcher is available from their website [here](https://etcher.balena.io/). First, we loaded the ISO image from our downloads and inserted our USB device that will become our boot drive. After we confirming the right drive we clicked, we flashed the drive and waited for the process to complete. 
+Next we had to then flash this ISO onto our Raspberry Pi. We used balenaEtcher to achieve this, which is available from their website [here](https://etcher.balena.io/). After installing balena, we loaded the ISO image from our downloads and inserted our USB device with the MicroSD card that will become our boot drive. After confirming the right drive was selected, we flashed the drive/MicroSD card and waited for the process to complete. 
 
 <img width="621" height="368" alt="Screenshot 2026-02-01 at 8 40 55 PM" src="https://github.com/user-attachments/assets/d91385ee-0eb6-464a-8804-562bbf3c2d68" />
 
-After the flash had completed we followed the CLI installation wizard to install Kali Linux on the Raspberry Pi. Below shows the installation process completed as the Raspberry Pi booted. 
+After the flash had completed, we followed the CLI installation wizard to install Kali Linux on the Raspberry Pi. Below shows the installation process completed as the Raspberry Pi booted. 
 
 <img width="759" height="907" alt="Screenshot 2026-02-01 at 8 56 36 PM" src="https://github.com/user-attachments/assets/4a6a4a1a-dfca-47f0-9ffe-9da0ebccf579" />
 
