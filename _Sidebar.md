@@ -6,7 +6,7 @@
 
 ### ✨ [Methodology](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM1-%E2%80%90-Methodology)
 
-### ✨ [Preliminary Reports](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM1-%E2%80%90-Preliminary-reports)
+### ✨ [Preliminary Reports](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM1-%E2%80%90-Preliminary-work)
 
 # ⭐ [Semester 2 - Implementation ](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Semester-2-%E2%80%90-Implementation)
 
