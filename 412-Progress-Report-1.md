@@ -13,6 +13,13 @@ Next we had to then flash this ISO onto our Raspberry pi, we used balenaEtcher t
 
 <img width="621" height="368" alt="Screenshot 2026-02-01 at 8 40 55 PM" src="https://github.com/user-attachments/assets/d91385ee-0eb6-464a-8804-562bbf3c2d68" />
 
+After the flash had completed we followed the CLI installation wizard to install Kali Linux on the Raspberry pi. Bellow shows the installation process completed on our chosen device. 
+
+
+<img width="759" height="907" alt="Screenshot 2026-02-01 at 8 56 36 PM" src="https://github.com/user-attachments/assets/4a6a4a1a-dfca-47f0-9ffe-9da0ebccf579" />
+
+
+
 ### Resources Used
 
 The flash tool can be found [here](https://etcher.balena.io/)
