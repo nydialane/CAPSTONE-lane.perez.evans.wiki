@@ -6,6 +6,7 @@ Welcome to the Capstone Design wiki for Nydia Lane, Diego Perez, and Luc Evans!
 
 ![dijsdkjsd](https://github.com/user-attachments/assets/63f268e9-d7cf-45e0-95dc-65f80befe4b9)
 
+![joe](https://github.com/user-attachments/assets/9d1dca2e-cfb4-4d6e-9e59-574c00f9bbf2)
 
 
 ***
