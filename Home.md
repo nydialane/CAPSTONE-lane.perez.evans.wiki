@@ -41,7 +41,7 @@ Welcome to the CAPSTONE wiki for Nydia Lane, Diego Perez, and Luc Evans!
 
 ## CCC‐412 - Capstone Implementation
 
-### Preliminary Work 
+### Progress Reports
 
 [Progress Report 1]()
 
