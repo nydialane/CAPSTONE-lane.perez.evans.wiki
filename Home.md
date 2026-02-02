@@ -2,7 +2,7 @@
 
 Welcome to the CAPSTONE wiki for Nydia Lane, Diego Perez, and Luc Evans!
 
-<img width="220" height="170" alt="image" src="https://github.com/user-attachments/assets/e0e00873-a1df-4a68-b3d3-99311e0c8c7d" />
+![wokrinh](https://github.com/user-attachments/assets/5249f5d7-81fe-4a90-a066-754a4c8a0b0f)
 
 
 ***
