@@ -4,7 +4,7 @@
 The image below shows the hardware we have acquired for our project. It includes a Google Pixel 3 from the Leahy Center, a Raspbery Pi 4 Model B from Furkan, and HDMI cable, and a USB/Micro SD card reader for burning an ISO onto the provided Micro SD Card. In addition to the items below, we also have other necessary equipment like a USB Mouse, USB Keyboard, Monitor, and a power cord.
 <img width="1289" height="574" alt="image" src="https://github.com/user-attachments/assets/8b08eea7-eb62-40c4-8cc3-11f4fd7aaf65" />
 
-
+## Burning the ISO to the Micro SD
 We first grabbed the proper Kali image that's compatible with our raspberry pi. The version used is the ARM image and we downloaded the Raspberry Pi 3, 4,4 400, 5 and 500 (64 -bit).
 
 <img width="621" height="510" alt="Screenshot 2026-02-01 at 8 40 17 PM" src="https://github.com/user-attachments/assets/01251b13-4aef-4466-8786-8142951f0687" />
