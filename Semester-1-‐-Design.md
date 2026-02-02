@@ -1,6 +1,7 @@
 ## CCC‐410 - Capstone Design
 
-https://www.canva.com/design/DAG_GH613Z0/ZZnZbjXOAnQcDX96LuzbHg/view?utm_content=DAG_GH613Z0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf894c59d2a
+![meer](https://github.com/user-attachments/assets/3e1da84b-7ee9-472e-97b4-bd5ee2be50f3)
+
 
 ### Capstone Topic Ideas
 
