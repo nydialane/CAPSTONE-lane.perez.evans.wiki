@@ -2,11 +2,11 @@
 
 # ⭐ [Semester 1 - Design](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Semester-1-%E2%80%90-Design)
 
-## ✨ [Literature Review](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Literature-Review)
+### ✨ [Literature Review](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Literature-Review)
 
-## ✨ [Methodology]()
+### ✨ [Methodology]()
 
-## ✨ [Preliminary Report]()
+### ✨ [Preliminary Report]()
 
 # ⭐ [Semester 2 - Implementation ](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Semester-2-%E2%80%90-Implementation)
 
