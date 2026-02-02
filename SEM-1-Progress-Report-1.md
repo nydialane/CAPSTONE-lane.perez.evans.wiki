@@ -1,4 +1,4 @@
-# 412 Progress Report 1
+# Progress Report 1
 
 ## Hardware 
 The image below shows the hardware we have acquired for our project. It includes a Google Pixel 3 from the Leahy Center, a Raspbery Pi 4 Model B from Furkan, and HDMI cable, and a USB/Micro SD card reader for burning an ISO onto the provided Micro SD Card. In addition to the items below, we also have other necessary equipment like a USB Mouse, USB Keyboard, Monitor, and a power cord.
