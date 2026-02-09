@@ -12,7 +12,7 @@
 
 ### 🌟 [Preliminary Reports](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM-2-%E2%80%90-prelim-reports)
 
-### 🌟 [Showcase]()
+### 🌟 [Showcase](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM2-%E2%80%90-Presentation)
 
 ### 🌟 [Final Paper]()
 
