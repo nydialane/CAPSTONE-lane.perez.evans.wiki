@@ -17,4 +17,12 @@
 
 ### Showcase
 
+[Presentation 1]()
+
+[Midterm Presentation]()
+
+[Presentation 2]()
+
+[Final Presentation]()
+
 ### Final Paper
