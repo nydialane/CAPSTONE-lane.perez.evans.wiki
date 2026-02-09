@@ -10,7 +10,7 @@
 
 # ⭐ [Semester 2 - Implementation ](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/Semester-2-%E2%80%90-Implementation)
 
-### 🌟 [Preliminary Reports]()
+### 🌟 [Preliminary Reports](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM-2-%E2%80%90-prelim-reports)
 
 ### 🌟 [Showcase]()
 
