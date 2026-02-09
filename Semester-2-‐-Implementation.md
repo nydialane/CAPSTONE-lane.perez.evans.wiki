@@ -7,7 +7,7 @@
 
 [Progress Report 1](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM-2-Progress-Report-1)
 
-[Progress Report 2]()
+[Progress Report 2](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM-2-Progress-Report-2)
 
 [Progress Report 3]()
 
