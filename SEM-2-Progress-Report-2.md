@@ -14,7 +14,7 @@ sudo apt install bluesnarfer
 sudo apt install macchanger
 ```
 ### Presentation 1
-* We also have a presentation covering our work thus far for the semester. A link is available [here]()
+* We also have a presentation covering our work thus far for the semester. A link is available [here](https://docs.google.com/presentation/d/1PADHf_wCeQIC7rl8hryJfVVJz2u9WuvvjJFW6muUsOw/edit?slide=id.g3c7135072b7_0_205#slide=id.g3c7135072b7_0_205)
 
 ### Resources Used
 
