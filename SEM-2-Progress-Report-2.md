@@ -20,5 +20,7 @@ The bluesnarfer tool can be found [here](https://www.kali.org/tools/bluesnarfer/
 The bluez tools pack can be found [here](https://www.kali.org/tools/bluez/)
 
 The articles below will help guide our attack steps. 
+
 [Bluesmacking](https://www.geeksforgeeks.org/ethical-hacking/bluesmack-attack-in-wireless-networks/)
+
 [Other Attacks](https://pub.nexttechlabap.in/bluetooth-hacking-exposed-uncovering-security-threats#heading-bluetooth-has-become-infamous-for-its-colorful-range-of-named-attacks-each-targets-specific-weaknesses-in-device-configuration-protocol-design-or-user-behavior-while-some-attacks-are-more-annoying-than-dangerous-others-offer-full-remote-control-to-the-attacker)
