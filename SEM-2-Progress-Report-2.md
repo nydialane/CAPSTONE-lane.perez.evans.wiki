@@ -10,8 +10,11 @@ sudo apt update
 sudo apt upgrade # this may take a while
 reboot # this may not be necessary, but it's helpful for locking in your changes
 sudo apt install bluez
+sudo apt install bluesnarfer
 sudo apt install macchanger
 ```
+### Presentation 1
+* We also have a presentation covering our work thus far for the semester. A link is available [here]()
 
 ### Resources Used
 
