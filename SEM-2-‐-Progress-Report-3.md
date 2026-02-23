@@ -40,7 +40,7 @@ The bluesnarfer tool can be found [here](https://www.kali.org/tools/bluesnarfer/
 
 We also used a few forums and articles to assist in troubleshooting and our overall conclusion:
 
-* [1] troubleshootinghttps://www.linuxquestions.org/questions/linux-software-2/bluesnarfer-and-rfcomm-328184/ 
+* [1] https://www.linuxquestions.org/questions/linux-software-2/bluesnarfer-and-rfcomm-328184/ 
 
 * [2] https://www.offensive-wireless.com/how-to-bluesnarf-devices/ 
 
