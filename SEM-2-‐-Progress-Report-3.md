@@ -4,13 +4,13 @@
 
 This trial was all about getting our first connection from the attacking machine to the target device. We were establishing the connection through CLI tools and through the GUI bluetooth panel on Kali Linux. We first used the GUI bluetooth connection panel, trying to establish a connection with our target device. We ran into issues with authentication; the target device would connect then disconnect after a few seconds. The connection wasn't stable between Kali and the target device. We managed to get a stable connection between both devices by accepting the connection on the target device and with the proper timing a connection was made. On the CLI side of establishing the connection, we used hcitool, a bluetooth connection module in Kali Linux. We only used the scan command to try and test its feasibility. See image below for command usage.
 
-Image #1
+<img width="446" height="596" alt="image" src="https://github.com/user-attachments/assets/3a9c55c7-c3f3-420a-94fe-df3813221636" />
 
 ## Working with bluesnarfer
 
 * Once we knew we could establish a connection, we focused our efforts on our first attack, Bluesarfing. This involved using the Kali Linux tool [bluesnarfer](https://www.kali.org/tools/bluesnarfer/), which was originally developed in the 2000’s. We encountered multiple errors with the tool and our devices, leading to a working session with a lot of troubleshooting. The image below shows some of the errors we encountered.
 
-Image #2
+<img width="550" height="169" alt="image" src="https://github.com/user-attachments/assets/9f4abbf9-82da-4f9c-bed8-1e3e652d30e2" />
 
 ## Troubleshooting bluesnarfer
 
@@ -18,11 +18,11 @@ Image #2
 
 * One error code that was being thrown when attempting to run blue snarfer was “hci_read_remote_name”. Through the guidance of an article, we attempted to troubleshoot by creating a directory for the command to point to.
 
-Image #3
+<img width="394" height="205" alt="image" src="https://github.com/user-attachments/assets/44a21593-6689-4566-ae81-3ce637c6ea43" />
 
 Additionally we conducted a soft shutdown to possibly assist in building the connection via the hci tool scan. We also discovered that through the soft shutdown and disconnecting from the target device, we were able to conduct a scan and find our target device’s identity including MAC address.
 
-Image #4
+<img width="467" height="497" alt="image" src="https://github.com/user-attachments/assets/c01c8edd-fec5-43b9-8f6f-77dfeb51c76a" />
 
 ### Error 2: RFCOMMCREATEDEV failed
 
