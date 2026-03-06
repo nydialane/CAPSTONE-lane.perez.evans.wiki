@@ -6,7 +6,7 @@
 
 [Progress Report 3](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM-2-%E2%80%90-Progress-Report-3)
 
-[Preliminary Results]()
+[Preliminary Results](https://github.com/nydialane/CAPSTONE-lane.perez.evans/wiki/SEM-2-%E2%80%90-Preliminary-Results)
 
 [Progress Report 4]()
 
