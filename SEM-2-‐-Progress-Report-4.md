@@ -17,7 +17,7 @@
 ```
 sudo apt update
 sudo apt install python3
-sudo git clone https://github.com/jieggiI/BLUETOOTH-DOS-ATTACK-SCRIPT.git
+sudo git clone https://github.com/crypt0b0y/BLUETOOTH-DOS-ATTACK-SCRIPT.git
 cd BLUETOOTH-DOS-ATTACK-SCRIPT/
 python3 Bluetooth-DOS-Attack.py
 ```
