@@ -1,7 +1,5 @@
 ## CCC‐410 - Capstone Design
 
-![lsdbabyatmuddywater](https://github.com/user-attachments/assets/3e1da84b-7ee9-472e-97b4-bd5ee2be50f3)
-
 
 ### Capstone Topic Ideas
 
