@@ -3,7 +3,10 @@
 
 <h2 align="center">Welcome to the Capstone Design wiki for Nydia Lane, Diego Perez, and Luc Evans!</h2>
 
+
 <h1 align="center">─────────────── ⋆⋅☆⋅⋆ ───────────────</h1>
+
+
 
 ## ⏾ Semester 1 - Design
 
